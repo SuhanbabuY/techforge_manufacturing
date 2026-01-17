@@ -1,0 +1,79 @@
+{% extends 'base.html' %}
+{% block title %}Dashboard{% endblock %}
+{% block content %}
+   <div class="container mt-4">
+    <h1 class="mb-4">Dashboard</h1>
+
+    <div class="row g-4">
+        <!-- Card 1 -->
+        <div class="col-md-6">
+            <div class="card">
+                <div class="card-body">
+                    <h5 class="card-title">{{ total_parts }}</h5>
+                    <p class="card-text">
+                        Total Parts
+                    </p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Card 2 -->
+     <div class="col-md-6">
+            <div class="card">
+                <div class="card-body">
+                    <h5 class="card-title">{{ total_machines }}</h5>
+                    <p class="card-text">
+                        Total Machines
+                    </p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Card 3 -->
+        <div class="col-md-6">
+            <div class="card">
+                <div class="card-body">
+                    <h5 class="card-title">{{ total_workers }}</h5>
+                    <p class="card-text">
+                        Total Workers
+                    </p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Card 4 -->
+        <div class="col-md-6">
+            <div class="card">
+                <div class="card-body">
+                    <h5 class="card-title">{{ total_production_orders }}</h5>
+                    <p class="card-text">
+                        Total Orders
+                    </p>
+                </div>
+            </div>
+        </div>
+         <!-- Card 4 -->
+        <div class="col-md-6">
+            <div class="card">
+                <div class="card-body">
+                    <h5 class="card-title">{{ running_machines }}</h5>
+                    <p class="card-text">
+                        Running Machines
+                    </p>
+                </div>
+            </div>
+        </div>
+         <div class="col-md-6">
+            <div class="card">
+                <div class="card-body">
+                    <h5 class="card-title">{{ total_production_cost }}</h5>
+                    <p class="card-text">
+                        Total Production Cost
+                    </p>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+{% endblock %}

@@ -1,0 +1,17 @@
+{% extends "base.html" %}
+{% block title %}Add New Part{% endblock %}
+{% block content %}
+<div> 
+    <h1>{{ form.instance.pk|yesno:"Edit Parts, Add New Parts"}}</h1>
+    <form method="post">
+        {% csrf_token %}
+        {{ form.as_p }}
+        
+        {% if form.instance.pk %}
+        <button type="submit" class="btn btn-primary">+ Update Part</button>
+        {% else %}
+        <button type="submit" class="btn btn-success">+ Add New Part</button>
+        {% endif %}
+
+</div>
+{% endblock %}

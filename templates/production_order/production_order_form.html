@@ -1,0 +1,15 @@
+{%extends "base.html"%}
+{%block title%}Production Order {%endblock%}
+
+{%block content%}
+    <h2>Create Production Order</h2>
+    <form method="post">
+        {%csrf_token%}
+        {{form.as_p}}
+        {% if form.instance.pk %}
+            <button type="submit" class="btn btn-primary" >Update Production Order</button>
+        {% else %}
+            <button type="submit" class="btn btn-primary">Add New Production Order</button>
+        {% endif %}
+    </form>
+{%endblock%}
